@@ -1,0 +1,6 @@
+# requirements.txt
+# Order Manager Console App
+# All modules below are from Python Standard Library (no external install needed)
+# Included for clarity and compatibility.
+
+pickle5  # optional backport for older Python versions
